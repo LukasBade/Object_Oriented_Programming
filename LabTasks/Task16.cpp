@@ -2,23 +2,23 @@
 #include <vector>
 using namespace std;
 
+
+//class
 class Point
 {
 	double _x;
 	double _y;
 public:
-	// Konstruktor mit Parametern
+	//konstruktor
 	Point(double x = 0.0, double y = 0.0);
-	// Verschiebt einen Punkt
 	void move(double dx, double dy);
-	// gibt den Punkt auf der Konsole aus
 	void print(bool nl = true);
 };
 
-// Implementierung Konstruktor
+
 Point::Point(double x, double y) : _x(x), _y(y) {}
 
-// Implementierung Methoden
+
 void Point::move(double dx, double dy) {
 	_x += dx;
 	_y += dy;
@@ -31,31 +31,32 @@ void Point::print(bool nl) {
 	}
 }
 
+//class
 class Polygonline {
-	vector<Point> _points;
+	vector<Point> _points; //kopien
 public:
-	// Konstruktor
+	//Konstruktor
 	Polygonline();
-	// Konstruktor mit Parameter
+	//Konstruktor mit Parameter
 	Polygonline(Point& p);
-	// gibt die Elemente des Polygons auf der Konsole aus
+	//gibt die Elemente des Polygons auf der Konsole aus
 	void print(bool nl = true);
-	// Hängt einen Punkt hinten an
+	//Hängt einen Punkt hinten an
 	Polygonline& add_point(Point p);
-	// Hängt einen zusätzlichen Polygon hinten an
+	//Hängt einen zusätzlichen Polygon hinten an
 	void append_polygonline(Polygonline& pl);
-	// Verschiebt den gesamten Polygon
+	//erschiebt den gesamten Polygon
 	void move(double dx, double dy);
 };
 
-// Implementierung Konstruktor
+
 Polygonline::Polygonline() {}
 
 Polygonline::Polygonline(Point& p) {
 	_points.push_back(p);
 }
 
-// Implementierung Methoden
+
 Polygonline& Polygonline::add_point(Point p) {
 	_points.push_back(p);
 	return *this;

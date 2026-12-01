@@ -6,6 +6,7 @@ using namespace std;
 
 const unsigned int length = 10;
 
+//template für jeglichen datenytp 
 template <typename T, size_t N>
 array<T, N> sort(array<T, N> arr) {
     bool swapped;
