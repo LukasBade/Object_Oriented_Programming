@@ -19,7 +19,7 @@ public:
         int m = rem / 30;
         int d = rem % 30;
         
-        return Date(d + 1, m + 1, y + 1);
+        return Date(d+ 1, m + 1, y + 1);
     }
     
     // Ausgabeoperator für cout
@@ -33,6 +33,8 @@ public:
 
 int main(int argc, char *argv[])
 {
+
+    //date + integer
     Date begin_task = Date(26,10,2023);
     cout << "Die Aufgabe beginnt am " << begin_task << endl;
     Date end_task = begin_task + 6;
