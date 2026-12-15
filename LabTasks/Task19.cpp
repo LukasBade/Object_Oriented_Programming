@@ -8,6 +8,7 @@ using namespace std;
 //class meal abstract
 class Meal
 {
+    //Auch Attribute 
     public:
         virtual void prepare() = 0;
         virtual void add_topping(string topping) = 0;
